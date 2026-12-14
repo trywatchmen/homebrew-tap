@@ -38,21 +38,21 @@ end
 class WmEnterprise < Formula
   desc "WatchmenCLI Enterprise - fleet security scanner, monitor, and MCP server"
   homepage "https://trywatchmen.cloud"
-  version "3.2.15"
+  version "3.2.16"
 
   on_macos do
     on_arm do
-      url "https://trywatchmen.cloud/api/downloads/license-check?platform=mac&version=3.2.15",
+      url "https://trywatchmen.cloud/api/downloads/license-check?platform=mac&version=3.2.16",
           using: WatchmenLicenseDownloadStrategy
-      sha256 "9fb40ecd42858ceffcee1e8fed5d5754ddce1529ba65ede71235a575d52ac33a"
+      sha256 "ee9823d2b58ba2e8c9f4a07262d070e2ba2b88b930ca03f8684012ad7ec255be"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://trywatchmen.cloud/api/downloads/license-check?platform=linux&version=3.2.15",
+      url "https://trywatchmen.cloud/api/downloads/license-check?platform=linux&version=3.2.16",
           using: WatchmenLicenseDownloadStrategy
-      sha256 "8d95fc95a0627da33c7728673dfe0162d22b72ebccd42c871e0dd496c36f0666"
+      sha256 "8e59bbe7a655d1eaff8aee4f46026c8259caca221eedb71cd814848c524e255c"
     end
   end
 
